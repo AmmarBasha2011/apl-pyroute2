@@ -1,0 +1,20 @@
+{
+  "name": "pyroute2",
+  "package": "pyroute2",
+  "version": "1.0.0",
+  "title": "مكتبة pyroute2 — إدارة شبكة لينكس للغة APL",
+  "description": "إدارة شبكة لينكس. كلمات عربية للغة APL تلف حزمة pyroute2.",
+  "entry": "pyroute2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyroute2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyroute2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyroute2"
+}
